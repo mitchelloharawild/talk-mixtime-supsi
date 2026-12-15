@@ -19,6 +19,14 @@ format:
     include-after-body: animate.html
 callout-appearance: simple
 bibliography: citations.yaml
+pagetitle: "Semantic vectors for forecasting: mixtime"
+date: 2026-06-10
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "SUPSI IDSIA"
+  event-place: "Lugano, Switzerland"
+slides-hub:
+  slug: mixtime-supsi
 ---
 
 ## {}
