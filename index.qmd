@@ -25,7 +25,8 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "SUPSI IDSIA"
   event-place: "Lugano, Switzerland"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: mixtime-supsi
 ---
 
